@@ -1,0 +1,24 @@
+[project]
+name = "programming-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { email = "martin.gaudard@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "geopandas>=1.2.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pdfplumber>=0.11.11",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+programming-project = "programming_project:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"
